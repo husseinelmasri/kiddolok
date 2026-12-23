@@ -1,14 +1,18 @@
 # KiddoLok — Legal
 
-Public legal information for the KiddoLok parent app and KiddoLok Kids app.
+The KiddoLok legal pages are published as a website:
 
-- [Privacy Policy](privacy-policy.md)
-- [Terms & Conditions](terms-conditions.md)
-- [Account & Data Deletion](account-data-deletion.md)
-- [Children's Privacy Policy](childrens-privacy-policy.md)
-- [Children's Terms & Conditions](childrens-terms-conditions.md)
+**https://husseinelmasri.github.io/**
 
-**Effective date:** 23 December 2026
+- [Privacy Policy](https://husseinelmasri.github.io/privacy-policy/)
+- [Terms & Conditions](https://husseinelmasri.github.io/terms-conditions/)
+- [Account & Data Deletion](https://husseinelmasri.github.io/account-data-deletion/)
+- [Children's Privacy Policy](https://husseinelmasri.github.io/childrens-privacy-policy/)
+- [Children's Terms & Conditions](https://husseinelmasri.github.io/childrens-terms-conditions/)
 
-**Operator:** Hussein Elmasri, independent developer of KiddoLok  
-**Contact:** [helmasri88@gmail.com](mailto:helmasri88@gmail.com)
+Effective date: 23 December 2026
+
+Operator: Hussein Elmasri, independent developer of KiddoLok  
+Contact: helmasri88@gmail.com
+
+The Markdown files in this repository are the editable source for the site; the published HTML is in the [husseinelmasri.github.io](https://github.com/husseinelmasri/husseinelmasri.github.io) repository.
