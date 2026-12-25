@@ -1,6 +1,6 @@
 # KiddoLok Terms & Conditions
 
-**Effective date: 23 December 2026**
+**Effective date: 24 December 2026**
 
 These Terms govern the KiddoLok parent app, the KiddoLok Kids app and related services (together, “KiddoLok”). By signing in or using KiddoLok, you agree to these Terms and acknowledge that you have read the Privacy Policy. If you do not agree, do not use the service.
 
@@ -28,9 +28,11 @@ Use KiddoLok only for lawful family supervision. Do not:
 - use automated tools to create accounts or send bulk requests;
 - use Emergency SOS falsely or in a way that could expose another person to unnecessary alarm or danger.
 
-## 5. Free service and future paid features
+## 5. Free and Premium plans
 
-KiddoLok is currently offered on a free plan and no payment is requested in the app. If paid features are introduced, the price, billing period, renewal and cancellation rules will be shown before you purchase. Purchases made through Google Play are also subject to Google Play's terms.
+KiddoLok offers a free plan with one child and one schedule. Optional Premium adds more children (up to five children in total) and more schedules (up to ten schedules in total). The Premium page shows the available prices before checkout: USD $3.99 per month billed monthly, or USD $23.99 per year billed yearly (equivalent to about $1.99 per month; shown as a rounded 50% saving compared with twelve monthly payments). Google Play shows the local currency and any applicable tax at checkout.
+
+The current preview build only displays pricing and does not process a real payment or create a paid entitlement. Premium can be previewed locally through the demo unlock. When Google Play billing is enabled, Google Play will process the purchase and Google Play's terms will also apply. Purchases made through Google Play are subject to Google Play's payment, refund and subscription rules. Subscriptions renew automatically unless cancelled through Google Play before the renewal date; cancellation stops future renewal charges and access normally continues until the end of the paid period. Deleting the app or your KiddoLok account does not cancel a Google Play subscription. Restore purchase is a planned feature and is not available in the preview build. We will not charge you until a purchase is clearly confirmed through Google Play. The price and plan features shown before purchase will apply; if we change them, we will give any notice and obtain any consent required by law.
 
 ## 6. Privacy and children
 
@@ -38,11 +40,11 @@ The Privacy Policy explains what data KiddoLok processes and why. Parent account
 
 ## 7. Third-party services
 
-KiddoLok uses Supabase for authentication, database and serverless functions, Google Firebase for push messaging, Google Play services for location and sign-in features where enabled, and Google Play for distribution. Android permissions and those services are operated by their providers, whose own terms and privacy notices may apply. We are not responsible for third-party services we do not control.
+KiddoLok uses Supabase for authentication, database and serverless functions, Google Firebase for push messaging, Google Play services for location and sign-in features where enabled, and Google Play for distribution and, when enabled, subscription billing. Android permissions and those services are operated by their providers, whose own terms and privacy notices may apply. We are not responsible for third-party services we do not control.
 
 ## 8. Changes, suspension and termination
 
-We may update or improve the service and these Terms. Material changes will be indicated by a new effective date and, where appropriate, a notice in the app. You may stop using KiddoLok at any time. We may suspend or end access where reasonably necessary for security, misuse, legal requirements or operation of the service. See the Account & Data Deletion page if you want your account and family data deleted.
+We may update or improve the service and these Terms. Material changes will be indicated by a new effective date and, where appropriate, a notice in the app. You may stop using KiddoLok at any time. We may suspend or end access where reasonably necessary for security, misuse, legal requirements or operation of the service. See the Account & Data Deletion page if you want your account and family data deleted. Cancelling a Premium subscription is handled separately through Google Play and does not by itself delete your account.
 
 ## 9. Disclaimers
 
