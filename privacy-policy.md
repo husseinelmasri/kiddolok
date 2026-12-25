@@ -1,6 +1,6 @@
 # KiddoLok Privacy Policy
 
-**Effective date: 23 December 2026**
+**Effective date: 24 December 2026**
 
 KiddoLok is an Android parental-control service made up of the **KiddoLok** parent app and the **KiddoLok Kids** app (together, “KiddoLok”, “we”, “us”). This Privacy Policy explains how we handle personal information for parents, guardians and children using the service.
 
@@ -14,7 +14,7 @@ KiddoLok is an Android parental-control service made up of the **KiddoLok** pare
 - Your email address, Supabase user identifier, sign-in and session tokens, and related security metadata.
 - Your display name and profile photo if you provide them.
 - The family name, your preferences inside the app, and messages you send to support.
-- Subscription or purchase status if paid features are introduced. Payment card details are handled by Google Play, not by us.
+- Premium purchase and entitlement status once Google Play billing is enabled, as described in section 9. Payment card details are handled by Google Play, not by us.
 
 ### Paired child-device information
 
@@ -50,6 +50,7 @@ We use the information to:
 - display screen-time, app and protection status;
 - show alerts, time-extension requests and protection notifications;
 - send Emergency SOS alerts and, only when available and permitted, live location to the linked parent;
+- process Premium subscriptions and entitlements when billing is enabled;
 - prevent abuse, investigate crashes or security issues and provide support;
 - comply with applicable legal obligations.
 
@@ -64,14 +65,14 @@ We share information only with:
 - **the family's linked parent device**, through the KiddoLok parent app;
 - **Supabase**, used for authentication, database storage and serverless functions;
 - **Google Firebase Cloud Messaging and Google Play services**, used for push delivery, Google sign-in (where enabled) and location services on the child device;
-- **Google Play**, for distribution and purchases;
+- **Google Play**, for distribution and, when enabled, purchases and subscription management;
 - professional advisers, authorities or other parties where required by law or reasonably necessary to protect safety, rights or security.
 
 These providers process information on our behalf or as independent controllers under their own terms. Our current Supabase project is hosted in the European Union. Information may be processed in other countries with appropriate safeguards where required.
 
 ## 4. Retention
 
-We keep family, device, usage, rule, alert and SOS records while the family uses KiddoLok. When a parent removes a child device, its token is revoked. When an account or family is deleted, we delete the associated records as described on the [Account & Data Deletion](account-data-deletion.md) page. Backups and security logs may take a limited additional period to expire, after which they are deleted or anonymised. We retain information longer only where law requires it or where needed to resolve a security dispute.
+We keep family, device, usage, rule, alert and SOS records while the family uses KiddoLok. When a parent removes a child device, its token is revoked. When an account or family is deleted, we delete the associated records as described on the [Account & Data Deletion](account-data-deletion.md) page. Backups and security logs may take a limited additional period to expire, after which they are deleted or anonymised. We retain information longer only where law requires it or where needed to resolve a security dispute. Premium purchase and entitlement records may be kept longer where needed for accounting, tax, fraud prevention or legal obligations.
 
 ## 5. Security
 
@@ -97,5 +98,13 @@ We may need to verify that you control the family account before acting on a req
 ## 8. Changes and contact
 
 We may update this policy and will post a new effective date here. If a change is material, we will provide an appropriate notice in the app. Questions or requests can be sent to **helmasri88@gmail.com**.
+
+## 9. Premium subscriptions and payments
+
+The current preview build displays pricing but does not process a real payment or create a paid entitlement. When Google Play billing is enabled, Google Play will process your Premium purchase. We do not receive or store your full payment-card or bank details.
+
+For Premium, we receive and process purchase and entitlement information from Google Play, such as the product or plan and billing period, purchase token or order identifier, renewal, cancellation and refund status, purchase time, and country or currency where needed. This information is linked to your parent account and entitlement record. We use it to activate and restore Premium, manage entitlements, prevent fraud, respond to support and refund requests, and meet accounting, tax and legal obligations. The legal bases are performing our agreement with you and complying with legal obligations. Google Play's own privacy notice applies to its payment processing.
+
+We retain purchase and entitlement records for as long as needed to provide Premium and meet legal and accounting requirements. Deleting the app or your KiddoLok account does not cancel a Google Play subscription. If we add another payment processor, we will update this Policy and the in-app disclosures before collecting payment data.
 
 [Back to legal index](README.md)
