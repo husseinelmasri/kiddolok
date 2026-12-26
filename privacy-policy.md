@@ -25,6 +25,7 @@ KiddoLok is an Android parental-control service made up of the **KiddoLok** pare
 - Parental-control rules, schedules, policy versions, command delivery receipts, time-extension requests, alerts and activity details.
 - Installed app names/packages and daily foreground usage totals. Per-app usage is processed where the feature is enabled in your version of the app.
 - A Firebase Cloud Messaging registration token so the device can receive app notifications and Emergency SOS alerts.
+- Crash and stability diagnostics from both apps: if an app crashes or stops responding, Firebase Crashlytics collects the crash or ANR stack trace, app and operating-system version, device model, app state at the time and an app-installation identifier used to deduplicate reports. We do not intentionally attach child names, messages, phone numbers or policy details to crash reports.
 
 KiddoLok does not read the content of your messages, keystrokes, contacts, photos, web-browsing history or screen contents during ordinary supervision.
 
@@ -64,7 +65,7 @@ We share information only with:
 
 - **the family's linked parent device**, through the KiddoLok parent app;
 - **Supabase**, used for authentication, database storage and serverless functions;
-- **Google Firebase Cloud Messaging and Google Play services**, used for push delivery, Google sign-in (where enabled) and location services on the child device;
+- **Google Firebase Cloud Messaging, Firebase Crashlytics and Google Play services**, used for push delivery, crash and stability diagnostics, Google sign-in (where enabled) and location services on the child device;
 - **Google Play**, for distribution and, when enabled, purchases and subscription management;
 - professional advisers, authorities or other parties where required by law or reasonably necessary to protect safety, rights or security.
 
