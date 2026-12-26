@@ -2,7 +2,7 @@
 
 **Effective date: 26 December 2026**
 
-This page explains how a parent or guardian can request deletion of a KiddoLok account and family data. KiddoLok is operated by SparkiTechSolutions and can be contacted at **support@kiddolok.com**.
+This page explains how a parent or guardian can request deletion of a KiddoLok account and family data. KiddoLok is the operator of this service and can be contacted at **support@kiddolok.com**.
 
 ## Delete a child device
 
@@ -40,7 +40,7 @@ You can remove an individual child device from the Family section of the parent 
 
 ## Contact
 
-**SparkiTechSolutions**  
+**KiddoLok**  
 **support@kiddolok.com**
 
 [Back to legal index](README.md)

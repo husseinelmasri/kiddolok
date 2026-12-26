@@ -4,7 +4,7 @@
 
 KiddoLok is an Android parental-control service made up of the **KiddoLok** parent app and the **KiddoLok Kids** app (together, “KiddoLok”, “we”, “us”). This Privacy Policy explains how we handle personal information for parents, guardians and children using the service.
 
-**Operator:** SparkiTechSolutions  
+**Operator:** KiddoLok  
 **Contact:** support@kiddolok.com
 
 ## 1. Information we process
