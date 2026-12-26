@@ -12,13 +12,13 @@ KiddoLok is an Android parental-control service made up of the **KiddoLok** pare
 ### Parent and guardian information
 
 - Your email address, Supabase user identifier, sign-in and session tokens, and related security metadata.
-- Your display name and profile photo if you provide them.
+- Your display name and profile photo if you provide them. A parent profile photo is uploaded to Supabase with your parent profile and synced to parent devices where you sign in; it is not visible to other families.
 - The family name, your preferences inside the app, and messages you send to support.
 - Premium purchase and entitlement status once Google Play billing is enabled, as described in section 9. Payment card details are handled by Google Play, not by us.
 
 ### Paired child-device information
 
-- The child name or label, chosen avatar or photo, and age band.
+- The child name or label, chosen avatar or photo, and age band. A chosen child photo is uploaded to Supabase with the device profile and synced to the paired child device and your signed-in parent devices.
 - An installation identifier and a device credential, which is stored as a one-way hash on our server.
 - Device platform, app version, SDK version, pairing time and last-seen time.
 - Protection status and permission state, such as accessibility, usage access, battery optimisation, notification status, device-admin state and uninstall-protection state.
