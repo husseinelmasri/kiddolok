@@ -31,6 +31,6 @@ The [Children's Privacy Policy](childrens-privacy-policy.md) explains what the a
 
 ## 6. Changes and questions
 
-We may update these terms and will post a new effective date here. If you have a question, ask a parent or guardian to contact **sparkitechsolutions@gmail.com**.
+We may update these terms and will post a new effective date here. If you have a question, ask a parent or guardian to contact **support@kiddolok.com**.
 
 [Back to legal index](README.md)

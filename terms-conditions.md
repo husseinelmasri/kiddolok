@@ -16,7 +16,7 @@ Emergency SOS can alert linked parents when a child deliberately presses and hol
 
 ## 3. Accounts and security
 
-Parent accounts use email sign-in through Supabase Auth. Keep your email account and sign-in codes private. Pairing codes are short-lived and should only be shared with the child device being paired. You are responsible for activity under your account. Tell us promptly at **sparkitechsolutions@gmail.com** if you believe your account or a paired device has been compromised, and remove any device you no longer control.
+Parent accounts use email sign-in through Supabase Auth. Keep your email account and sign-in codes private. Pairing codes are short-lived and should only be shared with the child device being paired. You are responsible for activity under your account. Tell us promptly at **support@kiddolok.com** if you believe your account or a paired device has been compromised, and remove any device you no longer control.
 
 ## 4. Acceptable use
 
@@ -60,6 +60,6 @@ These Terms are governed by the laws applicable to the KiddoLok operator, withou
 
 ## 12. Contact
 
-For questions about these Terms, the service, or your account, contact **sparkitechsolutions@gmail.com**.
+For questions about these Terms, the service, or your account, contact **support@kiddolok.com**.
 
 [Back to legal index](README.md)

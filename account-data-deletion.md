@@ -2,7 +2,7 @@
 
 **Effective date: 26 December 2026**
 
-This page explains how a parent or guardian can request deletion of a KiddoLok account and family data. KiddoLok is operated by SparkiTechSolutions and can be contacted at **sparkitechsolutions@gmail.com**.
+This page explains how a parent or guardian can request deletion of a KiddoLok account and family data. KiddoLok is operated by SparkiTechSolutions and can be contacted at **support@kiddolok.com**.
 
 ## Delete a child device
 
@@ -12,7 +12,7 @@ In the parent app, open **Family**, select the child device and remove supervisi
 
 A parent or guardian can request full account deletion by email:
 
-1. Send an email from the email address registered to the KiddoLok parent account to **sparkitechsolutions@gmail.com**.
+1. Send an email from the email address registered to the KiddoLok parent account to **support@kiddolok.com**.
 2. Use the subject **“KiddoLok Account Deletion Request”**.
 3. Include the registered email and the family name or a child label so we can identify the account.
 4. We may ask you to verify control of the account. After verification, we will process the deletion request.
@@ -41,6 +41,6 @@ You can remove an individual child device from the Family section of the parent 
 ## Contact
 
 **SparkiTechSolutions**  
-**sparkitechsolutions@gmail.com**
+**support@kiddolok.com**
 
 [Back to legal index](README.md)

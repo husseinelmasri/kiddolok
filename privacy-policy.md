@@ -5,7 +5,7 @@
 KiddoLok is an Android parental-control service made up of the **KiddoLok** parent app and the **KiddoLok Kids** app (together, “KiddoLok”, “we”, “us”). This Privacy Policy explains how we handle personal information for parents, guardians and children using the service.
 
 **Operator:** SparkiTechSolutions  
-**Contact:** sparkitechsolutions@gmail.com
+**Contact:** support@kiddolok.com
 
 ## 1. Information we process
 
@@ -92,13 +92,13 @@ Depending on your location, you may have the right to request access, correction
 - change app permissions in Android Settings;
 - remove a child device in the parent app's Family section;
 - request deletion using the [Account & Data Deletion](account-data-deletion.md) instructions;
-- contact us at **sparkitechsolutions@gmail.com**.
+- contact us at **support@kiddolok.com**.
 
 We may need to verify that you control the family account before acting on a request. You may also complain to your local data-protection authority.
 
 ## 8. Changes and contact
 
-We may update this policy and will post a new effective date here. If a change is material, we will provide an appropriate notice in the app. Questions or requests can be sent to **sparkitechsolutions@gmail.com**.
+We may update this policy and will post a new effective date here. If a change is material, we will provide an appropriate notice in the app. Questions or requests can be sent to **support@kiddolok.com**.
 
 ## 9. Premium subscriptions and payments
 

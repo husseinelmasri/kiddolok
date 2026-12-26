@@ -13,6 +13,6 @@ The KiddoLok legal pages are published as a website:
 Effective date: 26 December 2026
 
 Operator: SparkiTechSolutions  
-Contact: sparkitechsolutions@gmail.com
+Contact: support@kiddolok.com
 
 The Markdown files in this repository are the editable source for the site; the published HTML is in the [husseinelmasri.github.io](https://github.com/husseinelmasri/husseinelmasri.github.io) repository.

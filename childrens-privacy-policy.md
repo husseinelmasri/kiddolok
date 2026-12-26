@@ -4,7 +4,7 @@
 
 This page explains, in simple language, what the **KiddoLok Kids** app does with information. It is written for children and their parents or guardians.
 
-KiddoLok is operated by SparkiTechSolutions. If you have a question, ask a parent or guardian to email **sparkitechsolutions@gmail.com**.
+KiddoLok is operated by SparkiTechSolutions. If you have a question, ask a parent or guardian to email **support@kiddolok.com**.
 
 ## What KiddoLok Kids can see
 
