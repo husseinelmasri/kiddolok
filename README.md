@@ -1,7 +1,5 @@
 # KiddoLok — Legal
 
-The KiddoLok legal pages are published as a website:
-
 **https://kiddolok.com/**
 
 - [Privacy Policy](https://kiddolok.com/privacy-policy/)
@@ -15,4 +13,3 @@ Effective date: 26 December 2026
 Operator: KiddoLok  
 Contact: support@kiddolok.com
 
-The Markdown files in this repository are the editable source for the site; the published HTML is in the [husseinelmasri.github.io](https://github.com/husseinelmasri/husseinelmasri.github.io) repository.
