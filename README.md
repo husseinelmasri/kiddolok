@@ -2,13 +2,13 @@
 
 The KiddoLok legal pages are published as a website:
 
-**https://husseinelmasri.github.io/**
+**https://kiddolok.com/**
 
-- [Privacy Policy](https://husseinelmasri.github.io/privacy-policy/)
-- [Terms & Conditions](https://husseinelmasri.github.io/terms-conditions/)
-- [Account & Data Deletion](https://husseinelmasri.github.io/account-data-deletion/)
-- [Children's Privacy Policy](https://husseinelmasri.github.io/childrens-privacy-policy/)
-- [Children's Terms & Conditions](https://husseinelmasri.github.io/childrens-terms-conditions/)
+- [Privacy Policy](https://kiddolok.com/privacy-policy/)
+- [Terms & Conditions](https://kiddolok.com/terms-conditions/)
+- [Account & Data Deletion](https://kiddolok.com/account-data-deletion/)
+- [Children's Privacy Policy](https://kiddolok.com/childrens-privacy-policy/)
+- [Children's Terms & Conditions](https://kiddolok.com/childrens-terms-conditions/)
 
 Effective date: 26 December 2026
 
