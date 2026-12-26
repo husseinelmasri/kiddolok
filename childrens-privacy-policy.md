@@ -1,10 +1,10 @@
 # KiddoLok Kids — Children's Privacy Policy
 
-**Effective date: 23 December 2026**
+**Effective date: 26 December 2026**
 
 This page explains, in simple language, what the **KiddoLok Kids** app does with information. It is written for children and their parents or guardians.
 
-KiddoLok is operated by Hussein Elmasri. If you have a question, ask a parent or guardian to email **helmasri88@gmail.com**.
+KiddoLok is operated by SparkiTechSolutions. If you have a question, ask a parent or guardian to email **sparkitechsolutions@gmail.com**.
 
 ## What KiddoLok Kids can see
 

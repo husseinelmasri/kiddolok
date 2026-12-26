@@ -1,6 +1,6 @@
 # KiddoLok Kids — Terms & Conditions
 
-**Effective date: 23 December 2026**
+**Effective date: 26 December 2026**
 
 These child-friendly terms explain how to use **KiddoLok Kids**. The KiddoLok parent Terms & Conditions also apply to the family service.
 
@@ -31,6 +31,6 @@ The [Children's Privacy Policy](childrens-privacy-policy.md) explains what the a
 
 ## 6. Changes and questions
 
-We may update these terms and will post a new effective date here. If you have a question, ask a parent or guardian to contact **helmasri88@gmail.com**.
+We may update these terms and will post a new effective date here. If you have a question, ask a parent or guardian to contact **sparkitechsolutions@gmail.com**.
 
 [Back to legal index](README.md)

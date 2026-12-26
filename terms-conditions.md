@@ -1,6 +1,6 @@
 # KiddoLok Terms & Conditions
 
-**Effective date: 24 December 2026**
+**Effective date: 26 December 2026**
 
 These Terms govern the KiddoLok parent app, the KiddoLok Kids app and related services (together, “KiddoLok”). By signing in or using KiddoLok, you agree to these Terms and acknowledge that you have read the Privacy Policy. If you do not agree, do not use the service.
 
@@ -16,7 +16,7 @@ Emergency SOS can alert linked parents when a child deliberately presses and hol
 
 ## 3. Accounts and security
 
-Parent accounts use email sign-in through Supabase Auth. Keep your email account and sign-in codes private. Pairing codes are short-lived and should only be shared with the child device being paired. You are responsible for activity under your account. Tell us promptly at **helmasri88@gmail.com** if you believe your account or a paired device has been compromised, and remove any device you no longer control.
+Parent accounts use email sign-in through Supabase Auth. Keep your email account and sign-in codes private. Pairing codes are short-lived and should only be shared with the child device being paired. You are responsible for activity under your account. Tell us promptly at **sparkitechsolutions@gmail.com** if you believe your account or a paired device has been compromised, and remove any device you no longer control.
 
 ## 4. Acceptable use
 
@@ -60,6 +60,6 @@ These Terms are governed by the laws applicable to the KiddoLok operator, withou
 
 ## 12. Contact
 
-For questions about these Terms, the service, or your account, contact **helmasri88@gmail.com**.
+For questions about these Terms, the service, or your account, contact **sparkitechsolutions@gmail.com**.
 
 [Back to legal index](README.md)
