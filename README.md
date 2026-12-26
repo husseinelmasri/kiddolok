@@ -10,6 +10,6 @@
 
 Effective date: 26 December 2026
 
-Operator: KiddoLok  
+Operator: SparkiTechSolutions  
 Contact: support@kiddolok.com
 
