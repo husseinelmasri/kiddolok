@@ -1,6 +1,6 @@
 # KiddoLok Terms & Conditions
 
-**Effective date: 26 December 2026**
+**Effective date: 30 December 2026**
 
 These Terms govern the KiddoLok parent app, the KiddoLok Kids app and related services (together, “KiddoLok”). By signing in or using KiddoLok, you agree to these Terms and acknowledge that you have read the Privacy Policy. If you do not agree, do not use the service.
 
@@ -40,11 +40,11 @@ The Privacy Policy explains what data KiddoLok processes and why. Parent account
 
 ## 7. Third-party services
 
-KiddoLok uses Supabase for authentication, database and serverless functions, Google Firebase for push messaging, Google Play services for location and sign-in features where enabled, and Google Play for distribution and, when enabled, subscription billing. Android permissions and those services are operated by their providers, whose own terms and privacy notices may apply. We are not responsible for third-party services we do not control.
+KiddoLok uses Supabase for authentication, database and serverless functions, Google Firebase for push messaging and crash/stability diagnostics, Google Play services for location and sign-in features where enabled, and Google Play for distribution and, when enabled, subscription billing. Android permissions and those services are operated by their providers, whose own terms and privacy notices may apply. We are not responsible for third-party services we do not control.
 
 ## 8. Changes, suspension and termination
 
-We may update or improve the service and these Terms. Material changes will be indicated by a new effective date and, where appropriate, a notice in the app. You may stop using KiddoLok at any time. We may suspend or end access where reasonably necessary for security, misuse, legal requirements or operation of the service. See the Account & Data Deletion page if you want your account and family data deleted. Cancelling a Premium subscription is handled separately through Google Play and does not by itself delete your account.
+We may update or improve the service and these Terms. Material changes will be indicated by a new effective date and, where appropriate, a notice in the app. You may stop using KiddoLok at any time. We may suspend or end access where reasonably necessary for security, misuse, legal requirements or operation of the service. You can delete your account in the parent app under **Setting → your parent profile → Delete account**, or follow the [Account & Data Deletion](account-data-deletion.md) page. If another parent account is already a member of the family, the shared family remains available to the remaining parent and only your account, profile, membership and own notification tokens are removed. Cancelling a Premium subscription is handled separately through Google Play and does not by itself delete your account.
 
 ## 9. Disclaimers
 

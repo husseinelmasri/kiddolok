@@ -1,6 +1,6 @@
 # KiddoLok Privacy Policy
 
-**Effective date: 26 December 2026**
+**Effective date: 30 December 2026**
 
 KiddoLok is an Android parental-control service made up of the **KiddoLok** parent app and the **KiddoLok Kids** app (together, “KiddoLok”, “we”, “us”). This Privacy Policy explains how we handle personal information for parents, guardians and children using the service.
 
@@ -13,6 +13,7 @@ KiddoLok is an Android parental-control service made up of the **KiddoLok** pare
 
 - Your email address, Supabase user identifier, sign-in and session tokens, and related security metadata.
 - Your display name and profile photo if you provide them. A parent profile photo is uploaded to Supabase with your parent profile and synced to parent devices where you sign in; it is not visible to other families.
+- A Firebase Cloud Messaging registration token for your parent device so it can receive alerts, time-extension requests and protection notifications.
 - The family name, your preferences inside the app, and messages you send to support.
 - Premium purchase and entitlement status once Google Play billing is enabled, as described in section 9. Payment card details are handled by Google Play, not by us.
 
@@ -28,6 +29,10 @@ KiddoLok is an Android parental-control service made up of the **KiddoLok** pare
 - Crash and stability diagnostics from both apps: if an app crashes or stops responding, Firebase Crashlytics collects the crash or ANR stack trace, app and operating-system version, device model, app state at the time and an app-installation identifier used to deduplicate reports. We do not intentionally attach child names, messages, phone numbers or policy details to crash reports.
 
 KiddoLok does not read the content of your messages, keystrokes, contacts, photos, web-browsing history or screen contents during ordinary supervision.
+
+### Camera during pairing
+
+The Kids app asks for camera access only when the child chooses **Scan QR Code** while pairing. Camera frames are processed on the device to read the pairing code shown by the parent app. We do not save or upload those camera images, and the camera is not used during ordinary supervision.
 
 ### Emergency SOS information
 
@@ -73,7 +78,7 @@ These providers process information on our behalf or as independent controllers 
 
 ## 4. Retention
 
-We keep family, device, usage, rule, alert and SOS records while the family uses KiddoLok. When a parent removes a child device, its token is revoked. When an account or family is deleted, we delete the associated records as described on the [Account & Data Deletion](account-data-deletion.md) page. Backups and security logs may take a limited additional period to expire, after which they are deleted or anonymised. We retain information longer only where law requires it or where needed to resolve a security dispute. Premium purchase and entitlement records may be kept longer where needed for accounting, tax, fraud prevention or legal obligations.
+We keep family, device, usage, rule, alert and SOS records while the family uses KiddoLok. When a parent removes a child device, its token is revoked. You can delete your account in the parent app under **Setting → your parent profile → Delete account**, or by following the [Account & Data Deletion](account-data-deletion.md) page. In-app deletion is processed when the request succeeds. If another parent account is already a member, the shared family remains available to the remaining parent and only your account, profile, membership and own notification tokens are removed; when you are the sole parent, the family and its child-device records are also deleted. Backups and security logs may take a limited additional period to expire, after which they are deleted or anonymised. We retain information longer only where law requires it or where needed to resolve a security dispute. Premium purchase and entitlement records may be kept longer where needed for accounting, tax, fraud prevention or legal obligations.
 
 ## 5. Security
 
@@ -91,6 +96,7 @@ Depending on your location, you may have the right to request access, correction
 
 - change app permissions in Android Settings;
 - remove a child device in the parent app's Family section;
+- delete your account in the parent app under **Setting → your parent profile → Delete account**;
 - request deletion using the [Account & Data Deletion](account-data-deletion.md) instructions;
 - contact us at **support@kiddolok.com**.
 
