@@ -1,6 +1,6 @@
 # KiddoLok Kids — Terms & Conditions
 
-**Effective date: 26 December 2026**
+**Effective date: 30 December 2026**
 
 These child-friendly terms explain how to use **KiddoLok Kids**. The KiddoLok parent Terms & Conditions also apply to the family service.
 
@@ -10,7 +10,7 @@ KiddoLok Kids is installed and set up by a parent or guardian. You should unders
 
 ## 2. Parental controls
 
-Your parent can set screen-time limits, schedules and app-blocking rules. Some features need Android permissions such as accessibility, usage access, notifications and battery settings. If you turn a permission off, some protection features may stop working and your parent may be told that protection is missing.
+Your parent can set screen-time limits, schedules and app-blocking rules. Some features need Android permissions such as accessibility, usage access, notifications and battery settings. The camera is used only when you tap **Scan QR Code** during pairing; camera images are not saved or uploaded. If you turn a permission off, some protection features may stop working and your parent may be told that protection is missing.
 
 ## 3. Emergency SOS
 
@@ -27,7 +27,7 @@ Do not use Emergency SOS as a joke or to cause unnecessary alarm. Do not try to 
 
 ## 5. Privacy
 
-The [Children's Privacy Policy](childrens-privacy-policy.md) explains what the app reads and does not read. We do not advertise to children or sell their information. Your parent can remove the device or request deletion using the [Account & Data Deletion](account-data-deletion.md) page.
+The [Children's Privacy Policy](childrens-privacy-policy.md) explains what the app reads and does not read. We do not advertise to children or sell their information. Your parent can remove this device in the app's Family section or delete the parent account in the parent app's Setting menu under the parent profile. The [Account & Data Deletion](account-data-deletion.md) page explains deletion.
 
 ## 6. Changes and questions
 

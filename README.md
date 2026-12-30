@@ -8,8 +8,7 @@
 - [Children's Privacy Policy](https://kiddolok.com/childrens-privacy-policy/)
 - [Children's Terms & Conditions](https://kiddolok.com/childrens-terms-conditions/)
 
-Effective date: 26 December 2026
+Effective date: 30 December 2026
 
 Operator: SparkiTechSolutions  
 Contact: support@kiddolok.com
-

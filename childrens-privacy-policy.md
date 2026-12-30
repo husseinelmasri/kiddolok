@@ -1,6 +1,6 @@
 # KiddoLok Kids — Children's Privacy Policy
 
-**Effective date: 26 December 2026**
+**Effective date: 30 December 2026**
 
 This page explains, in simple language, what the **KiddoLok Kids** app does with information. It is written for children and their parents or guardians.
 
@@ -22,6 +22,10 @@ KiddoLok is operated by SparkiTechSolutions. If you have a question, ask a paren
 
 We do not show advertising to you and we do not sell your information.
 
+## Camera during pairing
+
+The camera is used only if you tap **Scan QR Code** while pairing, to read the code shown by your parent's app. Camera images are not saved or sent to your parent, and the camera is not used during normal supervision.
+
 ## Location and Emergency SOS
 
 KiddoLok Kids does **not** ask for location during normal setup and does not track your location normally.
@@ -39,7 +43,7 @@ Only your linked parent or guardian can see it through the KiddoLok parent app, 
 
 ## How long is it kept and how can it be deleted
 
-Information is kept while your family uses KiddoLok. Your parent can remove this device in the app's Family section or request deletion of the whole family account. The [Account & Data Deletion](account-data-deletion.md) page explains how.
+Information is kept while your family uses KiddoLok. Your parent can remove this device in the app's Family section, or delete the parent account in the parent app's Setting menu under the parent profile. The [Account & Data Deletion](account-data-deletion.md) page explains how deletion works when a family has one parent and when another parent account is already a member.
 
 ## Your choices
 
